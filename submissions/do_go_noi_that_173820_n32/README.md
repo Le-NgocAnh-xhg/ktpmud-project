@@ -30,7 +30,7 @@
   5. **Nhật ký và điện thoại:**
      - Nhật ký thao tác nối chuỗi băm SHA-256, phát hiện sửa hoặc xóa lén.
      - PWA cài được trên Android/iOS, vẫn tra giá và lập đơn khi mất mạng.
-- **Video demo 3–5 phút:** [xem trên Google Drive](https://drive.google.com/file/d/1OfeRWbHVuIMIIpJlmVaS5wiz_BoWunl9/view?usp=sharing). **Slide:** [slides/N32_Tuan13.pptx](slides/N32_Tuan13.pptx). **Ảnh chụp:** [docs/](docs/) (Hình 1–7 ở mục 4).
+- **Video demo 3–5 phút:** [xem trên Google Drive](https://drive.google.com/file/d/1OfeRWbHVuIMIIpJlmVaS5wiz_BoWunl9/view?usp=sharing). **Slide:** [slides/N32_Slide.pptx](slides/N32_Slide.pptx). **Ảnh chụp:** [docs/](docs/) (Hình 1–7 ở mục 4).
 - **Bản chạy thử (Render, gói miễn phí):** https://khanhvan-ktpmud.onrender.com. Máy chủ tự ngủ sau 15 phút không có
   ai truy cập, nên lần mở đầu tiên phải chờ khoảng 40–50 giây để khởi động lại; các lần sau mở bình thường. Nếu trang
   báo lỗi trong lúc chờ, tải lại sau 1 phút. Trang đăng nhập có nút chọn nhanh tài khoản demo (Chủ, Thợ, Quản trị), không cần
