@@ -221,6 +221,7 @@ Cập nhật cột *Trạng thái* (⬜ chưa / 🚧 đang / ✅ xong) vào cu�
     - kiểm thử, triển khai
     - phụ lục về công cụ AI
   - `N32_Tuan13.docx`: báo cáo Tuần 13
+  - 'N32_Bao_cao_Finnal': báo cáo cuối
   - `TestReport_v1.md`: kết quả kiểm thử, độ phủ, truy vết yêu cầu; `KetQua_KiemThu_v1.txt`: log chạy pytest bản nộp cuối
   - `SECURITY_REPORT.md`: rà soát bảo mật, đo hiệu năng, đánh giá AI (không áp dụng)
   - `BangChung_CSDL_v1.md`: truy cập đồng thời, diễn tập sao lưu – khôi phục, kế hoạch truy vấn và index. Phụ lục sinh tự động: `PhuLuc_KeHoachTruyVan_v1.md`, `PhuLuc_DienTapKhoiPhuc_v1.md`
@@ -229,4 +230,4 @@ Cập nhật cột *Trạng thái* (⬜ chưa / 🚧 đang / ✅ xong) vào cu�
 - `AI_USAGE.md`: công cụ AI đã dùng, phạm vi và cách kiểm chứng
 - `docs/`: ảnh chụp màn hình dùng trong README; `openapi.json` (đặc tả OpenAPI 3.1 xuất từ máy chủ: 82 đường dẫn, 92 thao tác); `ERD_CSDL.md` (ERD mức logic sinh từ CSDL; bản ảnh PNG ở `docs/erd/`)
 - `src/`: mã nguồn bản 2
-- `slides/`: `N32_Tuan12.pptx` (12 slide, có ghi chú thuyết trình), `N32_Tuan13.pptx`
+- `slides/`: `N32_slide.pptx` 
