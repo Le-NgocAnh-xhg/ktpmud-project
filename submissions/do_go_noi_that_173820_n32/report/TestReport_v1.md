@@ -1,8 +1,8 @@
-# Test Report v1 — noi_that_173820_n32
+# Test Report v1 — do_go_noi_that_173820_n32
 
 Sản phẩm: Nội thất Khanh Vân (bán hàng, kho nhiều xưởng, công nợ, HĐĐT).
 Phiên bản: 24/11/2026 (Tuần 12).
-Phụ trách kiểm thử: 202413965.
+Phụ trách kiểm thử: 173820_n32_tv3.
 
 ## 1. Phạm vi
 
@@ -94,7 +94,7 @@ Phần chưa phủ chủ yếu là:
 
 ## 4. Truy vết yêu cầu → user story → kiểm thử
 
-Bảng user story kèm tiêu chí Given/When/Then nằm ở mục 4.3.3 của báo cáo (`report/BaoCao_Tuan12.docx`).
+Bảng user story kèm tiêu chí Given/When/Then nằm ở mục 4.3.3 của báo cáo (`report/N32_Tuan12.docx`).
 
 | Yêu cầu | User story | Kiểm thử chứng minh | Kết quả |
 |---|---|---|---|
@@ -109,7 +109,7 @@ Bảng user story kèm tiêu chí Given/When/Then nằm ở mục 4.3.3 của b�
 | FR-11 Nhật ký thao tác | US-09 | test_ledger_immutability, test_worker (kiểm tra toàn vẹn) | Đạt |
 | FR-12 Phân quyền | US-10 | test_api, test_bao_mat, test_cong_thuc_gia | Đạt |
 | FR-13 Web và di động | US-11 | test_api (đồng bộ ngoại tuyến), MB-06, MB-07 | Đạt trên giả lập; cần máy thật |
-| NFR-02 Hiệu năng | — | `scripts/do_hieu_nang.py`: tra giá p95 146 ms, chốt đơn p95 31 ms (xem `BaoMat_HieuNang_v1.md`) | Đạt |
+| NFR-02 Hiệu năng | — | `scripts/do_hieu_nang.py`: tra giá p95 146 ms, chốt đơn p95 31 ms (xem `SECURITY_REPORT.md`) | Đạt |
 | NFR-05 Bảo mật | — | test_bao_mat, test_api, test_ledger_immutability | Đạt |
 | NFR-03 Độ sẵn sàng 99,5 % | — | Chưa vận hành thật | Chưa đánh giá |
 
@@ -137,7 +137,7 @@ Cơ chế bảo vệ:
 | Định dạng hệ số giá dùng `f"{Fraction(...):.3f}"`, cú pháp chỉ có từ Python 3.12, nên nạp dữ liệu mẫu lỗi `TypeError` trên Python 3.11 | Chạy trên Python 3.11 | Dùng `Decimal`, vẫn chính xác (commit `7914ad2`) |
 | `test_pricing.py` chứa khóa mẫu công khai của AWS, khớp regex quét secret của repo nộp bài nên CI lớp sẽ chặn PR | Chạy các mẫu regex của `validate_submission.py` trên mã nguồn | Tách chuỗi thành hai phần; giá trị và chữ ký kiểm tra giữ nguyên |
 | Luồng LISTEN realtime bị "hồi sinh" khi máy chủ khởi động lại trong cùng tiến trình, đẩy sự kiện vào vòng lặp đã đóng (`RuntimeWarning: coroutine … was never awaited`) | `test_worker.py` mới viết | Mỗi luồng một cờ dừng riêng; bỏ sự kiện khi vòng lặp đã đóng |
-| Khóa JWT mặc định công khai, webhook nhận khóa demo khi chạy thật, không giới hạn đăng nhập sai, tài khoản demo luôn hiện | Rà soát bảo mật | Xem `BaoMat_HieuNang_v1.md` mục 2 |
+| Khóa JWT mặc định công khai, webhook nhận khóa demo khi chạy thật, không giới hạn đăng nhập sai, tài khoản demo luôn hiện | Rà soát bảo mật | Xem `SECURITY_REPORT.md` mục 2 |
 
 ## 7. Chưa làm và kế hoạch
 

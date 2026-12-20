@@ -1,7 +1,7 @@
-﻿# Rà soát bảo mật, hiệu năng và đánh giá AI v1 — noi_that_173820_n32
+﻿# Rà soát bảo mật, hiệu năng và đánh giá AI v1 — do_go_noi_that_173820_n32
 
 Phiên bản: 06/12/2026
-Phụ trách: 202414375 (backend), 202414028 (frontend).
+Phụ trách: 173820_n32_tv1 (backend), 173820_n32_tv2 (frontend).
 
 ## 1. Phương pháp
 

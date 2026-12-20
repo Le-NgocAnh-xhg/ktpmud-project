@@ -1,4 +1,4 @@
-# Nội thất Khanh Vân: bán hàng, kho nhiều xưởng, công nợ và hóa đơn điện tử — noi_that_173820_n32
+# Nội thất Khanh Vân: bán hàng, kho nhiều xưởng, công nợ và hóa đơn điện tử — do_go_noi_that_173820_n32
 
 > Phần mềm bán hàng tại quầy và trên điện thoại cho một cửa hàng nội thất gỗ nhỏ. Phần mềm tính đúng giá hàng đặt theo
 > kích thước riêng, giữ tồn kho của nhiều xưởng trên sổ cái không sửa được, theo dõi công nợ hai chiều và tự xếp hàng đợi
@@ -30,13 +30,17 @@
   5. **Nhật ký và điện thoại:**
      - Nhật ký thao tác nối chuỗi băm SHA-256, phát hiện sửa hoặc xóa lén.
      - PWA cài được trên Android/iOS, vẫn tra giá và lập đơn khi mất mạng.
-- **Demo:** video 3–5 phút quay ở Tuần 14 theo [slides/KichBan_Video.md](slides/KichBan_Video.md). **Slide:** [slides/Slide_Tuan12.pptx](slides/Slide_Tuan12.pptx). **Ảnh chụp:** [docs/](docs/) (Hình 1–7 ở mục 4).
+- **Video demo 3–5 phút:** [xem trên Google Drive](https://drive.google.com/file/d/1OfeRWbHVuIMIIpJlmVaS5wiz_BoWunl9/view?usp=sharing). **Slide:** [slides/N32_Tuan13.pptx](slides/N32_Tuan13.pptx). **Ảnh chụp:** [docs/](docs/) (Hình 1–7 ở mục 4).
+- **Bản chạy thử (Render, gói miễn phí):** https://khanhvan-ktpmud.onrender.com. Máy chủ tự ngủ sau 15 phút không có
+  ai truy cập, nên lần mở đầu tiên phải chờ khoảng 40–50 giây để khởi động lại; các lần sau mở bình thường. Nếu trang
+  báo lỗi trong lúc chờ, tải lại sau 1 phút. Trang đăng nhập có nút chọn nhanh tài khoản demo (Chủ, Thợ, Quản trị), không cần
+  mật khẩu. Gói miễn phí không giữ ảnh minh họa và file XML hóa đơn khi máy chủ ngủ, nên các ảnh này có thể không hiện.
 
 ## 2. Phạm vi MVP
 
 | Trạng thái | Nội dung |
 |---|---|
-| ✅ Đã làm | Danh mục hàng có biến thể và thuộc tính theo nhóm; giá 3 tầng có lịch sử; 3 công thức giá hàng đặt riêng, chủ tự sửa; tìm kiếm tiếng Việt dưới 1 giây trên 20.000 mặt hàng; bán hàng, báo giá có link công khai, đặt cọc, bán chịu, trả hàng; sổ cái tồn, giữ chỗ 30 phút, bộ sản phẩm, phiếu nhập theo xưởng, kiểm kê; VietQR, webhook PayOS có chữ ký, "Máy nhận tiền" ký HMAC, xác nhận tay, lệch tiền, đối soát, chốt ngày; hàng đợi HĐĐT với Retry Worker (nhà cung cấp mô phỏng); công nợ khách và xưởng; phân quyền Chủ / Thợ / Quản trị; nhật ký chuỗi băm; PWA ngoại tuyến, thông báo đẩy Web Push, dự án app gốc Android/iOS (Capacitor); nhập danh mục từ file KiotViet; 236 test pytest + 31 test vitest, độ phủ backend 80 %, CI GitHub Actions; rà soát bảo mật (khóa ký tự sinh, chống dò mật khẩu, nâng thư viện hết lỗ hổng đã biết) và đo hiệu năng; user story kèm tiêu chí Given/When/Then, biểu đồ lớp và tuần tự trong báo cáo |
+| ✅ Đã làm | Danh mục hàng có biến thể và thuộc tính theo nhóm; giá 3 tầng có lịch sử; 3 công thức giá hàng đặt riêng, chủ tự sửa; tìm kiếm tiếng Việt dưới 1 giây trên 20.000 mặt hàng; bán hàng, báo giá có link công khai, đặt cọc, bán chịu, trả hàng; sổ cái tồn, giữ chỗ 30 phút, bộ sản phẩm, phiếu nhập theo xưởng, kiểm kê; VietQR, webhook PayOS có chữ ký, "Máy nhận tiền" ký HMAC, xác nhận tay, lệch tiền, đối soát, chốt ngày; hàng đợi HĐĐT với Retry Worker (nhà cung cấp mô phỏng); công nợ khách và xưởng; phân quyền Chủ / Thợ / Quản trị; nhật ký chuỗi băm; PWA ngoại tuyến, thông báo đẩy Web Push, dự án app gốc Android/iOS (Capacitor); nhập danh mục từ file KiotViet; 242 test pytest + 31 test vitest, độ phủ backend 80 %, CI GitHub Actions; rà soát bảo mật (khóa ký tự sinh, chống dò mật khẩu, nâng thư viện hết lỗ hổng đã biết) và đo hiệu năng; user story kèm tiêu chí Given/When/Then, biểu đồ lớp và tuần tự trong báo cáo |
 | 🚧 Đang làm | Chạy thử README trên máy sạch (Docker); kiểm thử trên điện thoại thật (ca MB-10 đến MB-15); đưa backlog Tuần 12–15 lên GitHub Issues |
 | ⬜ Chưa làm | Xuất HĐĐT thật với Viettel S-Invoice / VNPT (adapter viết theo tài liệu công khai, chưa thử tài khoản thật); file PDF hóa đơn từ HĐĐT mô phỏng; màn hình sửa thành phần bộ sản phẩm; build APK/iOS và thông báo đẩy khi tắt app gốc (cần FCM/APNs); đo độ sẵn sàng 99,5 % (NFR-03) khi vận hành thật; review chéo, video demo (Tuần 14) |
 | 🚫 Ngoài phạm vi | Tự xây hệ thống HĐĐT riêng (chỉ tích hợp nhà cung cấp hợp pháp); quản lý sản xuất, gia công đồ gỗ; vận chuyển, lịch thợ lắp; kết nối trực tiếp API ngân hàng (chỉ nhận qua PayOS hoặc Máy nhận tiền); nhiều chi nhánh; kế toán tổng hợp. Sản phẩm không có mô-đun AI |
@@ -83,8 +87,8 @@ src/
 │   ├── app/routers/       REST API, kiểm tra quyền theo vai trò
 │   ├── app/adapters/      HĐĐT, PayOS, lưu file Local/S3, Web Push
 │   ├── app/worker.py      Retry Worker
-│   ├── scripts/           smoke.py (đầu-cuối), do_hieu_nang.py (đo tải)
-│   └── tests/             236 test pytest
+│   ├── scripts/           smoke.py (đầu-cuối), do_hieu_nang.py (đo tải), ke_hoach_truy_van.py (EXPLAIN), dien_tap_khoi_phuc.py (diễn tập sao lưu), vi_du_api.py (ví dụ API)
+│   └── tests/             242 test pytest
 ├── frontend/              PWA Vue 3 (src/views: 12 màn hình), android/ và ios/ (Capacitor)
 ├── scripts/               setup.ps1, start.ps1, test.ps1, demo-public.ps1 (Windows)
 └── docker-compose.yml     db + api + worker
@@ -115,7 +119,7 @@ uvicorn app.main:app --port 8000      # http://localhost:8000, tài liệu API: 
 python -m app.worker                  # mở terminal thứ hai, cùng thư mục src/backend
 
 # Chạy test (cần PostgreSQL như cách B; pytest tự dựng CSDL riêng khanhvan_test)
-cd src/backend && python -m pytest -q     # 236 test; thêm --cov=app để đo độ phủ (cần pytest-cov)
+cd src/backend && python -m pytest -q     # 242 test; thêm --cov=app để đo độ phủ (cần pytest-cov)
 cd src/frontend && npx vitest run         # 31 test (Node 22.12 trở lên)
 ```
 
@@ -166,11 +170,11 @@ Dữ liệu mẫu gồm:
 
 ## 5. Hướng phát triển Tuần 11–15
 
-| Tuần | Mục tiêu | Đầu việc chính | Phụ trách (MSSV) | Tiêu chí hoàn thành | Trạng thái |
+| Tuần | Mục tiêu | Đầu việc chính | Phụ trách | Tiêu chí hoàn thành | Trạng thái |
 |:---:|---|---|---|---|:---:|
-| 11 (18–23/11) | Chốt MVP & CI | Chốt phạm vi MVP; README 6 mục; CI GitHub Actions; xin duyệt slug đề tài; backlog T12–15 lên Issues | 202414375, 202413965 | MVP chạy theo README; CI xanh; backlog có người phụ trách; PR #1 qua `validate_submission.py` | 🚧 |
-| 12 (24–30/11) | Kiểm thử & tích hợp | Test Report v1; đo độ phủ module lõi (mục tiêu ≥ 60 %); chạy README trên máy sạch; kiểm thử máy thật MB-10..15 | 202413965, 202414028 | Test chạy bằng một lệnh; có Test Report v1; luồng chính không lỗi nghiêm trọng | 🚧 |
-| 13 (1–7/12) | Bảo mật & hiệu năng | Rà soát phân quyền, kiểm tra đầu vào, lộ secret; đo thời gian tìm kiếm và chốt đơn; ghi rõ sản phẩm không có mô-đun AI | 202414375, 202414028 | Không còn lỗi bảo mật mức cao đã biết; có số đo hiệu năng | ✅ |
+| 11 (18–23/11) | Chốt MVP & CI | Chốt phạm vi MVP; README 6 mục; CI GitHub Actions; xin duyệt slug đề tài; backlog T12–15 lên Issues | tv1, tv3 | MVP chạy theo README; CI xanh; backlog có người phụ trách; PR #1 qua `validate_submission.py` | 🚧 |
+| 12 (24–30/11) | Kiểm thử & tích hợp | Test Report v1; đo độ phủ module lõi (mục tiêu ≥ 60 %); chạy README trên máy sạch; kiểm thử máy thật MB-10..15 | tv3, tv2 | Test chạy bằng một lệnh; có Test Report v1; luồng chính không lỗi nghiêm trọng | 🚧 |
+| 13 (1–7/12) | Bảo mật & hiệu năng | Rà soát phân quyền, kiểm tra đầu vào, lộ secret; đo thời gian tìm kiếm và chốt đơn; ghi rõ sản phẩm không có mô-đun AI | tv1, tv2 | Không còn lỗi bảo mật mức cao đã biết; có số đo hiệu năng | ✅ |
 | 14 (8–14/12) | Review chéo & code freeze | Review mã của một nhóm khác; xử lý góp ý nhận được; quay video demo 3–5 phút | Cả nhóm | Có nhận xét review chéo; code freeze; có video | ⬜ |
 | 15 (15–21/12) | Nghiệm thu & bảo vệ | Tag `v1.0`; báo cáo cuối kỳ, slide, bảng Đã làm / Chưa làm; bảo vệ | Cả nhóm | Có release `v1.0`, README cuối, video, slide | ⬜ |
 
@@ -181,15 +185,16 @@ Cập nhật cột *Trạng thái* (⬜ chưa / 🚧 đang / ✅ xong) vào cu�
 - Tuần 12:
   - Đã xong: Test Report v1, độ phủ 80 %.
   - Còn lại: chạy README trên máy sạch, kiểm thử trên điện thoại thật.
-- Tuần 13 làm sớm ngày 24/11: rà soát bảo mật sửa 2 lỗi mức cao, đo hiệu năng (`report/BaoMat_HieuNang_v1.md`).
+- Tuần 13 làm sớm ngày 24/11: rà soát bảo mật sửa 2 lỗi mức cao, đo hiệu năng (`report/SECURITY_REPORT.md`).
 
 ## 6. Nhóm & tuân thủ
 
 - **Mã nhóm:** 173820_n32 (lớp 173820, nhóm N32).
 - **Thành viên:**
-  - `202414375` – Backend & Scrum Master
-  - `202414028` – Frontend và app di động
-  - `202413965` – Phân tích nghiệp vụ & kiểm thử
+  - `173820_n32_tv1` – Backend & Scrum Master
+  - `173820_n32_tv2` – Frontend và app di động
+  - `173820_n32_tv3` – Phân tích nghiệp vụ & kiểm thử
+  - Bảng đối chiếu mã thành viên với họ tên và MSSV chỉ có trong bài làm PDF nộp trên MS Teams, không đưa lên GitHub.
 - **Zero PII:**
   - Khách hàng, xưởng, số điện thoại, mã số thuế và tài khoản trong dữ liệu mẫu (`src/backend/app/seed.py`, `hang_mau_bo_sung.py`) đều là giả lập.
   - File xuất danh mục KiotViet của cửa hàng (tên hàng, giá, tồn; không có thông tin cá nhân) không đưa vào bài nộp này.
@@ -198,11 +203,12 @@ Cập nhật cột *Trạng thái* (⬜ chưa / 🚧 đang / ✅ xong) vào cu�
 
   | Công cụ | Dùng cho | Kiểm chứng |
   |---|---|---|
-  | Claude Code (Anthropic) | Hỗ trợ viết mã bản 2 (backend, frontend, app di động), test tự động, CI, rà soát bảo mật, đo hiệu năng; cập nhật báo cáo, vẽ biểu đồ lớp và tuần tự; viết README, Test Report | Chạy lại toàn bộ 236 pytest + 31 vitest; đối chiếu biểu đồ với mã nguồn; người phụ trách từng phần đọc lại mã |
+  | Claude Code (Anthropic) | Hỗ trợ viết mã bản 2 (backend, frontend, app di động), test tự động, CI, rà soát bảo mật, đo hiệu năng; cập nhật báo cáo, vẽ biểu đồ lớp và tuần tự; viết README, Test Report | Chạy lại toàn bộ 242 pytest + 31 vitest; đối chiếu biểu đồ với mã nguồn; người phụ trách từng phần đọc lại mã |
   | Antigravity (Google) | Dựng bản prototype 1 (không nằm trong `src/` của bài nộp) | Bộ test `tests/` của prototype |
   | Google Gemini | Phân tích yêu cầu, chuẩn hóa Use Case | Nhóm đối chiếu với phỏng vấn chủ cửa hàng |
 
-- **Dữ liệu lớn (> 10 MB):** không có. File lớn nhất là báo cáo `.pdf`, 3,8 MB.
+- **Chi tiết dùng AI:** [AI_USAGE.md](AI_USAGE.md).
+- **Dữ liệu lớn (> 10 MB):** không có trong repo. Video demo để trên Google Drive (link ở mục 1). File lớn nhất là `report/N32_Tuan12.docx`, 4,6 MB.
 
 ## Cấu trúc thư mục bài nộp
 
@@ -214,7 +220,13 @@ Cập nhật cột *Trạng thái* (⬜ chưa / 🚧 đang / ✅ xong) vào cu�
     - thiết kế dữ liệu, biểu đồ lớp và tuần tự
     - kiểm thử, triển khai
     - phụ lục về công cụ AI
-  - `TestReport_v1.md`: kết quả kiểm thử, độ phủ, truy vết yêu cầu
-- `docs/`: ảnh chụp màn hình dùng trong README
+  - `N32_Tuan13.docx`: báo cáo Tuần 13
+  - `TestReport_v1.md`: kết quả kiểm thử, độ phủ, truy vết yêu cầu; `KetQua_KiemThu_v1.txt`: log chạy pytest bản nộp cuối
+  - `SECURITY_REPORT.md`: rà soát bảo mật, đo hiệu năng, đánh giá AI (không áp dụng)
+  - `BangChung_CSDL_v1.md`: truy cập đồng thời, diễn tập sao lưu – khôi phục, kế hoạch truy vấn và index. Phụ lục sinh tự động: `PhuLuc_KeHoachTruyVan_v1.md`, `PhuLuc_DienTapKhoiPhuc_v1.md`
+  - `ViDu_API_v1.md`: 18 ví dụ request/response thật của API (thành công và lỗi 400/401/403/404/409/422), sinh tự động và tự kiểm mã HTTP
+  - `ReviewCheo_N31.md`: review chéo nhóm N31 theo phân công
+- `AI_USAGE.md`: công cụ AI đã dùng, phạm vi và cách kiểm chứng
+- `docs/`: ảnh chụp màn hình dùng trong README; `openapi.json` (đặc tả OpenAPI 3.1 xuất từ máy chủ: 82 đường dẫn, 92 thao tác); `ERD_CSDL.md` (ERD mức logic sinh từ CSDL; bản ảnh PNG ở `docs/erd/`)
 - `src/`: mã nguồn bản 2
-- `slides/`: `N32_Tuan12.pptx` (12 slide, có ghi chú thuyết trình)
+- `slides/`: `N32_Tuan12.pptx` (12 slide, có ghi chú thuyết trình), `N32_Tuan13.pptx`

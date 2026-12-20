@@ -5,7 +5,7 @@ Phần mềm bán hàng tại quầy (POS), quản lý kho nhiều xưởng, cô
 
 **Đồ án Kỹ thuật Phần mềm Ứng dụng (ET3260) — lớp 173820, nhóm N32, Đại học Bách Khoa Hà Nội**
 Giảng viên hướng dẫn: TS. Hoàng Quang Huy
-Thành viên (MSSV): 202414375 · 202414028 · 202413965. Hồ sơ nộp lớp nằm trong thư mục `nop_bai/`; đóng gói vào bản fork
+Thành viên: 173820_n32_tv1 · 173820_n32_tv2 · 173820_n32_tv3. Hồ sơ nộp lớp nằm trong thư mục `nop_bai/`; đóng gói vào bản fork
 repo nộp bài bằng `python scripts/dong_goi_nop_bai.py <thư mục fork>`.
 
 Kho mã gồm hai thế hệ:

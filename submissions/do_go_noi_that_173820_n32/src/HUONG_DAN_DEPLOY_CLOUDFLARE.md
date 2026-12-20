@@ -212,6 +212,18 @@ Khôi phục bằng:
 
 ```powershell
 & 'C:\Program Files\PostgreSQL\17\bin\pg_restore.exe' --clean --no-owner -h localhost -U khanhvan -d khanhvan <file.dump>
+$LASTEXITCODE   # phải là 0
+```
+
+pg_restore gặp lỗi vẫn chạy tiếp và chỉ báo ở dòng cuối (`errors ignored on restore: N`). Mã thoát khác 0 hoặc có
+dòng đó nghĩa là khôi phục thiếu: đừng mở bán lại, kiểm tra từng lỗi trước. Trước migration 008, bảng từ đồng nghĩa
+`tu_dong_nghia` bị mất đúng theo cách này.
+
+Nên diễn tập khôi phục định kỳ (mỗi tháng, hoặc sau khi nâng cấp). Script dưới đây sao lưu, khôi phục sang một CSDL
+tạm, đối chiếu từng bảng với CSDL đang dùng rồi xóa CSDL tạm. Nó chỉ đọc CSDL đang dùng:
+
+```powershell
+& $py scripts\dien_tap_khoi_phuc.py --ra dien_tap.md   # mã thoát 0 = khôi phục đúng
 ```
 
 ## 7. Xử lý sự cố
