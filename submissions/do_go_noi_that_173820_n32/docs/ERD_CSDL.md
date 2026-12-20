@@ -245,7 +245,7 @@ erDiagram
     phieu_nhap |o--o{ so_cai_ton : "phieu_nhap_id"
 ```
 
-## Bán hang
+## Bán hàng
 
 
 ```mermaid
