@@ -232,3 +232,4 @@ Cập nhật cột *Trạng thái* (⬜ chưa / 🚧 đang / ✅ xong) vào cu�
 - `docs/`: ảnh chụp màn hình dùng trong README; `openapi.json` (đặc tả OpenAPI 3.1 xuất từ máy chủ: 82 đường dẫn, 92 thao tác); `ERD_CSDL.md` (ERD mức logic sinh từ CSDL; bản ảnh PNG ở `docs/erd/`)
 - `src/`: mã nguồn bản 2
 - `slides/`: `N32_Slide.pptx` (slide cuối kỳ) 
+- **Link draw:** [mở sơ đồ trên diagrams.net](https://viewer.diagrams.net/?nav=1#Uhttps%3A%2F%2Fraw.githubusercontent.com%2FLe-NgocAnh-xhg%2Fktpmud-project%2Fsubmit%2Fdo_go_noi_that_n32_173820%2Fsubmissions%2Fdo_go_noi_that_173820_n32%2Fdocs%2Fso_do.drawio) (DFD mức 1 và 2, Use Case, ERD, sơ đồ FR); file gốc: [docs/so_do.drawio](docs/so_do.drawio)
